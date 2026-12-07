@@ -14,12 +14,14 @@
         <nav class="flex justify-between w-full bg-pink-300 p-3 font-mono">
             <img id="websiteLogo" class="hover:cursor-pointer w-18 h-auto" src="images/zeepkist-logo.png" alt="logo">
             <h1 class="text-lg lg:text-4xl font-bold">Zeepkist fan shop</h1>
-            <button id="shoppingCartButton" class="hover:cursor-pointer hover:outline-3 hover:outline-black bg-white rounded-full p-2">
-                <img class="w-4 h-auto lg:w-8" src="images/index-images/shopping-cart.png" alt="shopping-cart">
+            <div>
+                <button id="shoppingCartButton" class="hover:cursor-pointer hover:outline-3 hover:outline-black bg-white rounded-full p-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart preview-icon"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"/><circle cx="18" cy="20" r="2"/><circle cx="8" cy="20" r="2"/></svg>
+                </button>
                 <div class="rounded-full absolute right-2 top-2 bg-red-500 w-4 h-4">
-                    <p id="shoppingCartAmount" class="text-white text-xs"></p>
+                    <p id="shoppingCartAmount" class="text-center text-white text-xs"></p>
                 </div>
-            </button>
+            </div>
         </nav>
     </header>
 
