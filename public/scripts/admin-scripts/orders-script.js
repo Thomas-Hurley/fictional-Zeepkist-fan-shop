@@ -16,25 +16,29 @@ function createOrder(ordersData) {
     ordersProductSection.innerHTML = '';
 
     if (ordersData.length !== 0) {   
+        
         for (let i = 0; i < ordersData.length; i++) {
-            let totalprice = 0;
-            
+            let totalPrice = 0;
+            let totalAmount = 0;
+
             for (let j = 0; j < ordersData[i].length; j++) {
-                totalprice += ordersData[i][j].price;
+                totalAmount += ordersData[i].length;
+                for (let k = 0; k < ordersData[i].length; k++) {                    
+                    totalPrice += ordersData[i][j].price;
+                }
             }
     
             let newOrder = document.createElement('div');
             newOrder.classList = 'card items-center grid grid-cols-12 bg-linear-to-r from-orange-300 to-pink-300 outline-2 outline-black p-3 rounded-md'
             newOrder.innerHTML = `
-                <p class="text-center col-span-4 text-lg">${ordersData[i].length} Items</p>
+                <p class="text-center col-span-4 text-lg">${totalAmount} Items</p>
                 <p class="text-center col-span-4 text-lg">Not sent</p>
-                <p class="text-center col-span-4 text-lg">€${totalprice.toFixed(2)}</p>
+                <p class="text-center col-span-4 text-lg">€${totalPrice.toFixed(2)}</p>
             `;
             
-            totalprice = 0;
-    
             ordersProductSection.appendChild(newOrder);
         }
+
     } else {
         let noOrdersMessage = document.createElement('p');
         noOrdersMessage.classList = 'text-xl text-red-500 text-center';
