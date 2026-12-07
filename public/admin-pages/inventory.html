@@ -1,11 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ZFS | Admin | Inventory</title>
+    <script defer src="../scripts/admin-scripts/inventory-script.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
-    
+
+<body class="min-h-screen flex flex-col">
+    <header>
+        <nav class="font-mono w-full bg-pink-300 p-3">
+            <div class="flex justify-between lg:w-8/9">
+                <img id="websiteLogo" class="hover:cursor-pointer w-18 h-auto" src="../images/zeepkist-logo.png" alt="logo">
+                <h1 class="text-md lg:text-4xl font-bold">Zeepkist fan shop</h1>
+                <div class="flex items-center text-md gap-10">
+                    <a class="font-black text-md md:text-lg" href="orders.html">Orders</a>
+                    <a class="font-black text-md md:text-lg text-pink-600" href="inventory.html">Product inventory</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="flex-1 py-20 px-[10%] bg-[url(../images/background.png)] bg-cover bg-bottom">
+        <h1 class="text-center text-5xl font-bold font-mono mb-5">Product inventory</h1>
+        <div class="bg-white rounded-lg shadow-lg shadow-gray-500 font-mono p-5">
+            <div class="grid grid-cols-12 mb-1 md:mb-3 p-3 items-center">
+                <h1 class="col-span-3 w-4/5 text-sm md:text-xl font-bold">Item</h1>
+                <h1 class="col-span-3 w-4/5 text-sm md:text-xl font-bold">Image URL</h1>
+                <h1 class="col-span-2 w-4/5 text-sm md:text-xl font-bold">In Stock</h1>
+                <h1 class="col-span-2 w-4/5 text-sm md:text-xl font-bold">Price</h1>
+                <button id="resetDataButton" class="col-span-2 text-center text-xs md:text-xl bg-orange-400 text-white font-bold py-1 px-2 rounded-md hover:cursor-pointer hover:bg-orange-500">Reset data ↻</button>
+            </div>
+            <div id="inventoryProductSection" class="flex flex-col gap-3">
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="flex justify-between bg-orange-400 p-5">
+        <div>
+            <p class="font-mono">email: example@email.com</p>
+            <p class="font-mono">phone: 06-12345678</p>
+            <p class="font-mono">location: Street 12 City</p>
+        </div>
+        <div>
+            <h1 class="font-mono text-lg font-bold">Zeepkist Hub:</h1>
+            <a href="https://zeepki.st/" target="_blank" class="text-blue-600 underline font-bold">Click here!</a>
+        </div>
+
+    </footer>
 </body>
 </html>
