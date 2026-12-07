@@ -24,6 +24,8 @@ https://github.com/Thomas-Hurley/fictional-Zeepkist-fan-shop
 
 https://zeepkist-fanshop.netlify.app/public/index.html
 
+- Due to issues with not enough credits on netlify, is the latest version not updated in this link. It is uploaded to GitHub.
+
 
 ## Figma design
 
