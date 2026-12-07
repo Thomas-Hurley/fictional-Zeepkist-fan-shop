@@ -1,0 +1,8 @@
+[build]
+  # Static HTML/JS site; Tailwind CSS is precompiled into public/css/style.css.
+  # Copy the product data next to the pages so fetch('../../db/products-data.json') resolves to /db/.
+  command = "cp -r db public/db"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "24"
